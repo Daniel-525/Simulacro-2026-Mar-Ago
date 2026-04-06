@@ -1,0 +1,12 @@
+h1{
+    margin-top: auto;
+    front-style: italic;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h2{
+    margin-top: auto;
+    front-style: larger;
+    font-family: 'Times New Roman', Times, serif;
+    color: aqua;
+}
